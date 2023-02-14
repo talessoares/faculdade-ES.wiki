@@ -1,0 +1,1 @@
+Informações retiradas do [site oficial](https://cursos.unipampa.edu.br/cursos/engenhariadesoftware/) da Universidade Federal Do Pampa - UNIPAMPA
